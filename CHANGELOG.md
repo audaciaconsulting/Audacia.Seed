@@ -1,5 +1,14 @@
 # Changelog
 
+## 3.0.8 - 2026-12-29
+
+## Changed
+
+- Updated Audacia.CodeAnalysis to version 2.2.1.
+- Updated Microsoft.EntityFrameworkCore to version 10.0.16.
+- Updated Microsoft.EntityFrameworkCore.Relational to version 10.0.16.
+- Updated Microsoft.EntityFrameworkCore.SqlServer to version 10.0.16.
+
 ## 3.0.7 - 2026-11-23
 
 ### Changed
