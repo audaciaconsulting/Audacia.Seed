@@ -2,7 +2,7 @@
 
 ## 3.0.8 - 2026-12-29
 
-## changed
+## Changed
 
 - Updated Audacia.CodeAnalysis to version 2.2.1.
 - Updated Microsoft.EntityFrameworkCore to version 10.0.16.
